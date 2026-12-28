@@ -7,7 +7,9 @@ authors = [
     { name = "jerymy-k", email = "karimimoha0@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pydantic-settings>=2.16.4",
+]
 
 [project.scripts]
 it-support-rag-assistant = "it_support_rag_assistant:main"
