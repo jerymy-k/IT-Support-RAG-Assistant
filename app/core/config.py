@@ -1,5 +1,5 @@
 from pydantic_settings import BaseSettings, SettingsConfigDict
-
+from pydantic import SecretStr
 
 class Settings(BaseSettings):
     app_name: str = "IT Support RAG Assistant"
@@ -13,4 +13,8 @@ class Settings(BaseSettings):
     retriever_top_k: int = 5
 
     retriever_score_threshold: float = 0.45
+    
+    groq_api_key: SecretStr = SecretStr("")
+    groq_model: str = "openai/gpt-oss-20b"
+    llm_temperature: float = 0.0
 settings = Settings()
