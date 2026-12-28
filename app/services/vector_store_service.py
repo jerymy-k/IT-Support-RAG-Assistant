@@ -11,7 +11,8 @@ def get_vector_store() -> Chroma:
         embedding_function=get_embedding_model(),
         collection_configuration={
             "hnsw": {"space": "cosine"}
-        }
+        },
+        relevance_score_fn=lambda distance: max(0.0, min(1.0, 1 - distance)),
     )
 
 def index_chunks(chunks: list[dict]) -> list[str]:

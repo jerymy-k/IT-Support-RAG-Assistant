@@ -10,5 +10,7 @@ class Settings(BaseSettings):
     chroma_persist_directory: str = "data/chroma"
     chroma_collection_name: str = "it_support"
 
+    retriever_top_k: int = 5
 
+    retriever_score_threshold: float = 0.45
 settings = Settings()
