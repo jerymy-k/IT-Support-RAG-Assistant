@@ -24,4 +24,7 @@ class Settings(BaseSettings):
     postgres_host: str
     postgres_port: int
 
+    jwt_secret_key: SecretStr
+    jwt_algorithm: str = "HS256"
+    jwt_expire_minutes: int = 30
 settings = Settings()
