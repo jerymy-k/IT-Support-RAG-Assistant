@@ -17,4 +17,11 @@ class Settings(BaseSettings):
     groq_api_key: SecretStr = SecretStr("")
     groq_model: str = "openai/gpt-oss-20b"
     llm_temperature: float = 0.0
+
+    postgres_user: str
+    postgres_password: SecretStr
+    postgres_db: str
+    postgres_host: str
+    postgres_port: int
+
 settings = Settings()
