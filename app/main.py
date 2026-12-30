@@ -7,6 +7,7 @@ from app.core.exceptions import (AppException,
                                  global_exception_handler)
 
 from app.api.auth import router as auth_router
+from app.api.query import router as query_router
 
 
 app = FastAPI(
@@ -22,4 +23,5 @@ def health():
     return {"status": "healthy"}
 
 app.include_router(auth_router)
+app.include_router(query_router)
 
