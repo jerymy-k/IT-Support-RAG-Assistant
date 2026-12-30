@@ -2,8 +2,9 @@ from langchain_chroma import Chroma
 
 from app.core.config import settings
 from app.services.embedding_service import get_embedding_model
+from functools import lru_cache
 
-
+@lru_cache(maxsize=1)
 def get_vector_store() -> Chroma:
 
     if settings.chroma_host:

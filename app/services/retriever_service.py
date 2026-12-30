@@ -9,6 +9,12 @@ def get_retriever():
         search_type="similarity_score_threshold",
         search_kwargs={
             "k": settings.retriever_top_k,
-            "score_threshold": settings.retriever_score_threshold
+            "score_threshold": settings.retriever_score_threshold,
+            "filter": {
+                "$and": [
+                    {"page": {"$gte": 16}},
+                    {"page": {"$lte": 194}}
+                ]
+            }
         }
     )

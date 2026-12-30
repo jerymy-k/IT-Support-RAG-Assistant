@@ -34,8 +34,15 @@ def test_top_k_and_threshold(tmp_path, monkeypatch):
     )
 
     store.add_texts(
-        texts=["wifi", "network", "router", "cake"],
-        ids=["1", "2", "3", "4"]
+        texts=["wifi", "network", "router", "cake", "wifi"],
+        ids=["1", "2", "3", "4", "5"],
+        metadatas=[
+            {"page": 51},
+            {"page": 52},
+            {"page": 53},
+            {"page": 54},
+            {"page": 8}
+        ]
     )
 
     monkeypatch.setattr(
@@ -58,3 +65,4 @@ def test_top_k_and_threshold(tmp_path, monkeypatch):
     ]
 
     assert retriever.invoke("unrelated") == []
+    assert all(16 <= doc.metadata["page"] <= 194 for doc in documents)

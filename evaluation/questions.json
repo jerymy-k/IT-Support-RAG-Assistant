@@ -1,0 +1,147 @@
+[
+    {
+        "id": 1,
+        "question": "How can I troubleshoot Wi-Fi connectivity problems?",
+        "answerable": true,
+        "reference_pages": [
+            50,
+            51,
+            52
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Why should IT support technicians avoid assumptions?",
+        "answerable": true,
+        "reference_pages": [
+            21,
+            59
+        ]
+    },
+    {
+        "id": 3,
+        "question": "How can I identify the root cause of an IT issue?",
+        "answerable": true,
+        "reference_pages": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+        ]
+    },
+    {
+        "id": 4,
+        "question": "How can I troubleshoot device drivers?",
+        "answerable": true,
+        "reference_pages": [
+            99,
+            100,
+            101,
+            102,
+            103
+        ]
+    },
+    {
+        "id": 5,
+        "question": "How do building materials affect Wi-Fi?",
+        "answerable": true,
+        "reference_pages": [
+            109,
+            110
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Why is documentation important for troubleshooting?",
+        "answerable": true,
+        "reference_pages": [
+            118,
+            119,
+            120,
+            121,
+            122
+        ]
+    },
+    {
+        "id": 7,
+        "question": "What is Windows Reliability History used for?",
+        "answerable": true,
+        "reference_pages": [
+            140,
+            141,
+            142,
+            143
+        ]
+    },
+    {
+        "id": 8,
+        "question": "How can Windows Event Viewer help diagnose problems?",
+        "answerable": true,
+        "reference_pages": [
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+        ]
+    },
+    {
+        "id": 9,
+        "question": "How does Quick Assist provide remote support?",
+        "answerable": true,
+        "reference_pages": [
+            171,
+            172,
+            173
+        ]
+    },
+    {
+        "id": 10,
+        "question": "What is Problem Steps Recorder used for?",
+        "answerable": true,
+        "reference_pages": [
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192
+        ]
+    },
+    {
+        "id": 11,
+        "question": "How do I bake a chocolate cake?",
+        "answerable": false,
+        "reference_pages": []
+    },
+    {
+        "id": 12,
+        "question": "Who won the 2018 FIFA World Cup?",
+        "answerable": false,
+        "reference_pages": []
+    },
+    {
+        "id": 13,
+        "question": "How do I cook pasta?",
+        "answerable": false,
+        "reference_pages": []
+    },
+    {
+        "id": 14,
+        "question": "What is the capital of Argentina?",
+        "answerable": false,
+        "reference_pages": []
+    },
+    {
+        "id": 15,
+        "question": "How do plants perform photosynthesis?",
+        "answerable": false,
+        "reference_pages": []
+    }
+]

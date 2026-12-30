@@ -1,0 +1,472 @@
+[
+    {
+        "id": 1,
+        "question": "How can I troubleshoot Wi-Fi connectivity problems?",
+        "answerable": true,
+        "reference_pages": [
+            50,
+            51,
+            52
+        ],
+        "answer": "**Troubleshooting Wi‑Fi connectivity problems**\n\n1. **Determine if the issue is device‑specific or network‑wide**  \n   • Ask whether all computers are affected or only some (e.g., a BYOD iPad works).  \n   • If only certain devices fail, the problem is likely local to those devices rather than the Wi‑Fi network or router【22】.  \n\n2. **Isolate the Wi‑Fi link**  \n   • Connect the device directly to the router with an Ethernet cable (use a USB‑to‑Ethernet adapter if needed).  \n   • If the device works over Ethernet, the problem is confined to the Wi‑Fi side【51】.  \n\n3. **Check the Wi‑Fi driver**  \n   • Verify that the Wi‑Fi driver is installed and up‑to‑date.  \n   • Reinstall or update the driver if it is missing or corrupted【51】.  \n\n4. **Verify Wi‑Fi network settings**  \n   • Confirm that the device’s Wi‑Fi settings (SSID, password, security type) are correct and have not become corrupt【51】.  \n\n5. **Inspect router Wi‑Fi configuration**  \n   • Ensure the router’s Wi‑Fi is enabled and that its settings (channel, security, etc.) have not changed or been disabled【51】.  \n\n6. **Consider environmental factors**  \n   • Remember that building materials (e.g., wood in U.S. homes, different construction standards elsewhere) and distance can affect signal strength and stability【109】.  \n\n7. **Follow a systematic approach**  \n   • Keep an open mind, start at the end (the device) and work backward to the source, avoiding assumptions that the issue is purely driver or hardware【71】.  \n\nThese steps, taken in order, will help isolate and resolve most Wi‑Fi connectivity problems.",
+        "sources": [
+            {
+                "chunk_id": "51_1",
+                "page": 51,
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "page": 71,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "71_1"
+            },
+            {
+                "page": 109,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "109_2"
+            },
+            {
+                "page": 22,
+                "chunk_id": "22_2",
+                "source": "The IT Support Handbook.pdf"
+            }
+        ],
+        "reference_hit": true,
+        "rejected": false,
+        "response_time": 31.57
+    },
+    {
+        "id": 2,
+        "question": "Why should IT support technicians avoid assumptions?",
+        "answerable": true,
+        "reference_pages": [
+            21,
+            59
+        ],
+        "answer": "IT support technicians should avoid assumptions because doing so limits their diagnostic ability and increases the risk of incorrect conclusions.  \n- The handbook states that assuming a problem (e.g., a cloud outage, a mis‑configured printer driver, or a user’s lack of knowledge) can lead to wrong fixes and wasted effort【The IT Support Handbook.pdf, page 21】.  \n- It also warns that without a substantive initial assessment you cannot gauge a user’s technical literacy, current workload, or the importance of the device to them, which can affect how you approach the issue【The IT Support Handbook.pdf, page 59】.  \n- Finally, the middle section of the troubleshooting narrative emphasizes the need for detailed user information and thorough diagnostic steps; assumptions bypass this critical information gathering【The IT Support Handbook.pdf, page 121】.",
+        "sources": [
+            {
+                "page": 21,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "21_1"
+            },
+            {
+                "page": 121,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "121_2"
+            },
+            {
+                "page": 59,
+                "chunk_id": "59_1",
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "114_1",
+                "page": 114
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "page": 18,
+                "chunk_id": "18_1"
+            }
+        ],
+        "reference_hit": true,
+        "rejected": false,
+        "response_time": 1.52
+    },
+    {
+        "id": 3,
+        "question": "How can I identify the root cause of an IT issue?",
+        "answerable": true,
+        "reference_pages": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+        ],
+        "answer": "To identify the root cause of an IT issue, follow the steps outlined in the handbook:\n\n1. **Ask the foundational questions**  \n   • “What is the problem?” – understand the basics before moving on.  \n   • “Has the problem occurred before?” – check past tickets or user history.  \n   • “Is the problem affecting anybody else?” – determine if it’s localized or widespread.  \n   (Chapter 2, page 33; Chapter 2, page 50)\n\n2. **Use the Reliability Monitor**  \n   • Review concise Event Viewer data to see when crashes, errors, warnings, or critical events occurred.  \n   (Chapter 6, page 69)\n\n3. **Apply a process of elimination**  \n   • Systematically rule out causes that are definitely not responsible.  \n   (Chapter 6, page 68)\n\n4. **Document findings**  \n   • Keep quality paperwork and reporting to ensure nothing is missed.  \n   (Chapter 11‑13, page 72)\n\nThese steps help you trace the issue back to its root cause.",
+        "sources": [
+            {
+                "chunk_id": "69_3",
+                "page": 69,
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "33_3",
+                "page": 33
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "page": 50,
+                "chunk_id": "50_1"
+            },
+            {
+                "chunk_id": "72_1",
+                "page": 72,
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "page": 68,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "68_3"
+            }
+        ],
+        "reference_hit": true,
+        "rejected": false,
+        "response_time": 18.92
+    },
+    {
+        "id": 4,
+        "question": "How can I troubleshoot device drivers?",
+        "answerable": true,
+        "reference_pages": [
+            99,
+            100,
+            101,
+            102,
+            103
+        ],
+        "answer": "To troubleshoot device drivers, follow these steps:\n\n1. **Use System Restore** – Search for “System Restore” in the Start Menu and roll back recent changes or updates that may have caused the driver issue.  \n   *Source: The IT Support Handbook.pdf, page 99.*\n\n2. **Check the driver in Device Manager** – Open the device’s Properties panel.  \n   *Source: The IT Support Handbook.pdf, page 99.*\n\n3. **View detailed driver information** – In the Properties dialog, go to the **Details** tab and use the drop‑down menu to see driver version, release date, and other settings.  \n   *Source: The IT Support Handbook.pdf, page 101.*\n\n4. **Review driver events** – In the Properties dialog, open the **Events** tab to see any stored events related to the device.  \n   *Source: The IT Support Handbook.pdf, page 102.*\n\n5. **Re‑plug the device** – Unplug the USB device and plug it into a different socket (sometimes multiple sockets are needed) to force Windows to reload the driver and make the device visible again.  \n   *Source: The IT Support Handbook.pdf, page 103.*",
+        "sources": [
+            {
+                "page": 99,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "99_1"
+            },
+            {
+                "page": 100,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "100_2"
+            },
+            {
+                "chunk_id": "101_1",
+                "page": 101,
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "page": 102,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "102_1"
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "103_1",
+                "page": 103
+            }
+        ],
+        "reference_hit": true,
+        "rejected": false,
+        "response_time": 5.23
+    },
+    {
+        "id": 5,
+        "question": "How do building materials affect Wi-Fi?",
+        "answerable": true,
+        "reference_pages": [
+            109,
+            110
+        ],
+        "answer": "Building materials can block or weaken Wi‑Fi signals. Thick stone, brick, and concrete walls are especially effective at attenuating the signal, so users in buildings made of these materials often experience reduced range and connectivity problems. In contrast, wood‑based construction (common in the U.S.) is less obstructive to Wi‑Fi signals. (The IT Support Handbook, pp. 109‑110)",
+        "sources": [
+            {
+                "page": 109,
+                "chunk_id": "109_2",
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "page": 110,
+                "chunk_id": "110_1"
+            },
+            {
+                "page": 109,
+                "chunk_id": "109_1",
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "chunk_id": "110_2",
+                "page": 110,
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "chunk_id": "107_1",
+                "page": 107,
+                "source": "The IT Support Handbook.pdf"
+            }
+        ],
+        "reference_hit": true,
+        "rejected": false,
+        "response_time": 2.34
+    },
+    {
+        "id": 6,
+        "question": "Why is documentation important for troubleshooting?",
+        "answerable": true,
+        "reference_pages": [
+            118,
+            119,
+            120,
+            121,
+            122
+        ],
+        "answer": "Documentation is important for troubleshooting because it:\n\n* Saves time and money by giving technicians a clear record of what has already been checked and what steps have been attempted, so they can act quickly and avoid repeating work【The IT Support Handbook.pdf, page 114】.  \n* Provides concise, understandable instructions that allow any engineer to get up to speed immediately, ensuring they can proceed correctly if the initial solution fails【The IT Support Handbook.pdf, page 120】.  \n* Contains the “middle” of the support process—detailed diagnostic steps and fixes attempted—which is essential for ensuring appropriate solutions are implemented and for making necessary changes to procedures, policies, or hardware/software【The IT Support Handbook.pdf, page 121】.  \n* Enables others to track the progress of an issue at any time and to take over the case quickly, supporting training and knowledge transfer【The IT Support Handbook.pdf, page 122】.  \n\nThese points show that good documentation is vital for efficient, effective troubleshooting.",
+        "sources": [
+            {
+                "chunk_id": "114_1",
+                "source": "The IT Support Handbook.pdf",
+                "page": 114
+            },
+            {
+                "page": 121,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "121_2"
+            },
+            {
+                "page": 122,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "122_1"
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "130_2",
+                "page": 130
+            },
+            {
+                "page": 120,
+                "chunk_id": "120_3",
+                "source": "The IT Support Handbook.pdf"
+            }
+        ],
+        "reference_hit": true,
+        "rejected": false,
+        "response_time": 2.02
+    },
+    {
+        "id": 7,
+        "question": "What is Windows Reliability History used for?",
+        "answerable": true,
+        "reference_pages": [
+            140,
+            141,
+            142,
+            143
+        ],
+        "answer": "Windows Reliability History is a tool that lets you review the reliability of a PC over time. It displays a timeline of days with information, warning, and critical events, shows a reliability‑score graph, and allows you to click a date to see short summaries or detailed technical information for each event. You can copy event details, save the entire history as an XML file, or view a full list of all problem reports. (The IT Support Handbook, PDF page 141‑142)",
+        "sources": [
+            {
+                "chunk_id": "141_1",
+                "page": 141,
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "page": 142,
+                "chunk_id": "142_1"
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "page": 158,
+                "chunk_id": "158_1"
+            },
+            {
+                "page": 140,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "140_1"
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "page": 157,
+                "chunk_id": "157_1"
+            }
+        ],
+        "reference_hit": true,
+        "rejected": false,
+        "response_time": 4.02
+    },
+    {
+        "id": 8,
+        "question": "How can Windows Event Viewer help diagnose problems?",
+        "answerable": true,
+        "reference_pages": [
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+        ],
+        "answer": "Windows Event Viewer helps diagnose problems by:\n\n* Providing a central log of all Windows activity, including application, security, setup, and system events, which lets you see what happened when a user reported an issue【The IT Support Handbook.pdf, page 152】.  \n* Offering sortable column headers so you can order events by time and narrow the window to the period around the reported error【page 152】.  \n* Allowing you to filter logs to display only the information you need, making it easier to sift through the vast amount of data【page 151】.  \n* Displaying detailed event information—error codes, verbose descriptions, and a list of all occurrences of an event—when you double‑click an entry, giving the technical context needed for troubleshooting【page 151】.  \n* Enabling alerts for recurring problems and providing concise crash data through the Reliability Monitor, which pulls from the Event Viewer logs【page 158】【page 69】.",
+        "sources": [
+            {
+                "source": "The IT Support Handbook.pdf",
+                "page": 150,
+                "chunk_id": "150_1"
+            },
+            {
+                "page": 152,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "152_1"
+            },
+            {
+                "page": 151,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "151_1"
+            },
+            {
+                "chunk_id": "69_2",
+                "source": "The IT Support Handbook.pdf",
+                "page": 69
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "page": 158,
+                "chunk_id": "158_1"
+            }
+        ],
+        "reference_hit": true,
+        "rejected": false,
+        "response_time": 8.32
+    },
+    {
+        "id": 9,
+        "question": "How does Quick Assist provide remote support?",
+        "answerable": true,
+        "reference_pages": [
+            171,
+            172,
+            173
+        ],
+        "answer": "Quick Assist provides remote support by offering all the functions of Windows Remote Assistance—such as text‑based chat, inking, and on‑screen annotation—while also allowing the session to survive a reboot. It is available only on Windows 10 PCs and can be launched from the Start Menu【The IT Support Handbook.pdf, page 172】【The IT Support Handbook.pdf, page 167】.",
+        "sources": [
+            {
+                "page": 172,
+                "chunk_id": "172_1",
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "chunk_id": "171_1",
+                "source": "The IT Support Handbook.pdf",
+                "page": 171
+            },
+            {
+                "chunk_id": "167_1",
+                "page": 167,
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "page": 170,
+                "chunk_id": "170_1",
+                "source": "The IT Support Handbook.pdf"
+            }
+        ],
+        "reference_hit": true,
+        "rejected": false,
+        "response_time": 15.35
+    },
+    {
+        "id": 10,
+        "question": "What is Problem Steps Recorder used for?",
+        "answerable": true,
+        "reference_pages": [
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192
+        ],
+        "answer": "Problem Steps Recorder is a tool that lets an end user record every action they perform on their computer.  \nIt captures screenshots and annotates them with technical details about the actions, the PC’s status, and any running apps or services. The resulting file can be emailed to support staff for troubleshooting. (The IT Support Handbook, pp. 186, 190, 191)",
+        "sources": [
+            {
+                "source": "The IT Support Handbook.pdf",
+                "page": 186,
+                "chunk_id": "186_2"
+            },
+            {
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "190_1",
+                "page": 190
+            },
+            {
+                "page": 187,
+                "chunk_id": "187_1",
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "page": 191,
+                "chunk_id": "191_1",
+                "source": "The IT Support Handbook.pdf"
+            },
+            {
+                "page": 193,
+                "source": "The IT Support Handbook.pdf",
+                "chunk_id": "193_2"
+            }
+        ],
+        "reference_hit": true,
+        "rejected": false,
+        "response_time": 2.2
+    },
+    {
+        "id": 11,
+        "question": "How do I bake a chocolate cake?",
+        "answerable": false,
+        "reference_pages": [],
+        "answer": "No relevant information found in the handbook.",
+        "sources": [],
+        "reference_hit": false,
+        "rejected": true,
+        "response_time": 0.02
+    },
+    {
+        "id": 12,
+        "question": "Who won the 2018 FIFA World Cup?",
+        "answerable": false,
+        "reference_pages": [],
+        "answer": "No relevant information found in the handbook.",
+        "sources": [],
+        "reference_hit": false,
+        "rejected": true,
+        "response_time": 0.02
+    },
+    {
+        "id": 13,
+        "question": "How do I cook pasta?",
+        "answerable": false,
+        "reference_pages": [],
+        "answer": "No relevant information found in the handbook.",
+        "sources": [],
+        "reference_hit": false,
+        "rejected": true,
+        "response_time": 0.02
+    },
+    {
+        "id": 14,
+        "question": "What is the capital of Argentina?",
+        "answerable": false,
+        "reference_pages": [],
+        "answer": "No relevant information found in the handbook.",
+        "sources": [],
+        "reference_hit": false,
+        "rejected": true,
+        "response_time": 0.02
+    },
+    {
+        "id": 15,
+        "question": "How do plants perform photosynthesis?",
+        "answerable": false,
+        "reference_pages": [],
+        "answer": "No relevant information found in the handbook.",
+        "sources": [],
+        "reference_hit": false,
+        "rejected": true,
+        "response_time": 0.02
+    }
+]
