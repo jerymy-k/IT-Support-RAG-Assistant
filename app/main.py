@@ -8,6 +8,7 @@ from app.core.exceptions import (AppException,
 
 from app.api.auth import router as auth_router
 from app.api.query import router as query_router
+from app.api.history import router as history_router
 
 
 app = FastAPI(
@@ -24,4 +25,5 @@ def health():
 
 app.include_router(auth_router)
 app.include_router(query_router)
+app.include_router(history_router)
 
