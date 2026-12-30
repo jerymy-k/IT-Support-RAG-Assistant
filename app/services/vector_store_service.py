@@ -5,14 +5,25 @@ from app.services.embedding_service import get_embedding_model
 
 
 def get_vector_store() -> Chroma:
+
+    if settings.chroma_host:
+        connection = {
+            "host": settings.chroma_host,
+            "port": settings.chroma_port
+        }
+    else:
+        connection = {
+            "persist_directory": settings.chroma_persist_directory
+        }
+
     return Chroma(
         collection_name=settings.chroma_collection_name,
-        persist_directory=settings.chroma_persist_directory,
         embedding_function=get_embedding_model(),
         collection_configuration={
             "hnsw": {"space": "cosine"}
         },
-        relevance_score_fn=lambda distance: max(0.0, min(1.0, 1 - distance)),
+        relevance_score_fn=lambda d: max(0.0, min(1.0, 1 - d)),
+        **connection
     )
 
 def index_chunks(chunks: list[dict]) -> list[str]:

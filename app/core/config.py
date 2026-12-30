@@ -27,4 +27,7 @@ class Settings(BaseSettings):
     jwt_secret_key: SecretStr
     jwt_algorithm: str = "HS256"
     jwt_expire_minutes: int = 30
+
+    chroma_host: str | None = None
+    chroma_port: int = 8002
 settings = Settings()

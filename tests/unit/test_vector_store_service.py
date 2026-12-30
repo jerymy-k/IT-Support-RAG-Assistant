@@ -8,6 +8,7 @@ from app.services.vector_store_service import (
 
 
 def test_get_vector_store(monkeypatch):
+    monkeypatch.setattr(settings, "chroma_host", None)
     mock_chroma = Mock()
     mock_model = Mock()
 
@@ -59,3 +60,27 @@ def test_index_chunks(monkeypatch):
     )
 
     assert ids == ["test.pdf_1_1"]
+
+def test_get_vector_store_server(monkeypatch):
+    mock_chroma = Mock()
+
+    monkeypatch.setattr(
+        "app.services.vector_store_service.Chroma",
+        mock_chroma
+    )
+
+    monkeypatch.setattr(
+        "app.services.vector_store_service.get_embedding_model",
+        lambda: Mock()
+    )
+
+    monkeypatch.setattr(settings, "chroma_host", "chromadb")
+    monkeypatch.setattr(settings, "chroma_port", 8000)
+
+    get_vector_store()
+
+    kwargs = mock_chroma.call_args.kwargs
+
+    assert kwargs["host"] == "chromadb"
+    assert kwargs["port"] == 8000
+    assert "persist_directory" not in kwargs
